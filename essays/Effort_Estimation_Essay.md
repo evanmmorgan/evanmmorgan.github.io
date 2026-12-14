@@ -1,6 +1,15 @@
-# Estimating and Tracking Effort on Class Detective
-
-*Evan Morgan*
+---
+layout: essay
+type: essay
+title: "Estimating and Tracking Effort on Class Detective"
+# All dates must be YYYY-MM-DD format!
+date: 2026-12-13
+published: true
+labels:
+  - Software Engineering
+  - Effort Estimation
+  - Project Management
+---
 
 Class Detective is a Next.js web app that helps University of Hawaiʻi students find courses they're eligible for, plan semesters, and compare schedules with friends. Our team of four built it over three milestones. My work centered on the backend: account creation, the transcript JSON format and CSV converter, moving accounts and course plans into PostgreSQL with Prisma, and the friends and plan-sharing features.
 
