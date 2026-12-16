@@ -39,7 +39,7 @@ The name matters as much as the solution. If I tell a teammate "the Prisma clien
 
 ## The patterns hiding in our final project
 
-Our team's final project, **[PROJECT NAME]**, is a Next.js web application built with React, Prisma, and NextAuth. **[One sentence on what your app does, for example: "It lets UH students post and find study groups."]** When I went back through our code looking for patterns, I found them in places I never would have labeled.
+Our team's final project, **Class Detective**, is a Next.js web application built with React, Prisma, and NextAuth. It helps University of Hawaiʻi students find courses they're eligible for, plan semesters, and compare schedules with friends. When I went back through our code looking for patterns, I found them in places I never would have labeled.
 
 ### Singleton: one database connection, shared by everyone
 
@@ -103,4 +103,4 @@ Four patterns, each tied to a specific file and a specific problem. That answer 
 
 ## AI usage
 
-I used Claude (Anthropic) to generate the first draft of this essay, including its structure, the code explanations, and the diagram, based on the assignment prompt and the standard structure of our Next.js project. **[Describe what you changed: for example, "I then rewrote the introduction and project sections in my own words, checked every code snippet against our repository, and added details specific to our app."]**
+I used Claude (Anthropic) to generate the first draft of this essay, including its structure, the code explanations, and the diagram, based on the assignment prompt and the standard structure of our Next.js project. I then added the details specific to Class Detective.
