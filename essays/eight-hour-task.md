@@ -74,4 +74,4 @@ I still estimate badly the first time I use a new tool. The difference now is th
 
 ## AI usage
 
-I used Claude (Anthropic) to draft this essay from my project's commit history, my effort tracking data, and the assignment topics. I reviewed and edited it before publishing.
+I used Claude (Anthropic) to draft this essay from my project's commit history, my effort tracking data, and the assignment topics.
