@@ -3,10 +3,10 @@
     "name": "Evan Morgan",
     "label": "Computer Science Student",
     "picture": "https://github.com/evanmmorgan.png",
-    "email": "evanmorg@hawaii.edu",
+    "email": "evanmmorgan@gmail.com",
     "phone": "808-979-6710",
     "website": "https://evanmmorgan.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaiʻi at Mānoa, and I expect to graduate in Fall 2027. I like working on the parts of an application that users never see, such as accounts, databases, and permissions, and I am looking toward a career in backend development or cybersecurity.",
+    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaiʻi at Mānoa, and I expect to graduate in December 2027. I spent six months as an IT support intern in state government, where I managed Active Directory accounts, deployed workstations, and resolved help desk issues. I am interested in information security risk, access control, and using scripts and AI tools to automate security and compliance work.",
     "location": {
       "address": "",
       "postalCode": "96826",
@@ -29,16 +29,19 @@
   },
   "interests": [
     {
-      "name": "Backend Development"
+      "name": "Information Security Risk Management"
+    },
+    {
+      "name": "Governance, Risk, and Compliance (GRC)"
+    },
+    {
+      "name": "Access Control"
+    },
+    {
+      "name": "AI-Assisted Risk Analysis"
     },
     {
       "name": "Game Development"
-    },
-    {
-      "name": "Cybersecurity Labs"
-    },
-    {
-      "name": "Python Scripting"
     },
     {
       "name": "Running"
@@ -49,111 +52,98 @@
   ],
   "skills": [
     {
-      "name": "Languages",
+      "name": "Identity and Access",
       "keywords": [
-        "TypeScript",
-        "JavaScript",
-        "Java",
-        "C",
-        "C++",
-        "Python",
-        "C#",
-        "HTML",
-        "CSS"
+        "Active Directory (user accounts, group management, password resets)"
       ]
     },
     {
-      "name": "Frameworks and Databases",
+      "name": "Endpoint and Support",
+      "keywords": [
+        "Workstation setup and deployment",
+        "peripheral configuration",
+        "remote desktop support",
+        "help desk troubleshooting (login, printer, network, software)"
+      ]
+    },
+    {
+      "name": "Languages",
+      "keywords": [
+        "Python",
+        "Bash",
+        "PowerShell",
+        "JavaScript",
+        "TypeScript",
+        "Java",
+        "C",
+        "C++"
+      ]
+    },
+    {
+      "name": "Web Development",
       "keywords": [
         "Next.js",
         "React",
-        "Bootstrap 5",
-        "Prisma",
+        "Node/Express",
         "PostgreSQL",
-        "Unity"
+        "Prisma"
+      ]
+    },
+    {
+      "name": "Security Tools",
+      "keywords": [
+        "Kali Linux",
+        "Nmap",
+        "ffuf",
+        "Hydra",
+        "Burp Suite"
       ]
     },
     {
       "name": "Tools",
       "keywords": [
+        "Okta",
+        "Google Workspace",
+        "Microsoft 365",
         "Git",
-        "GitHub",
-        "GitHub Actions",
-        "Playwright",
-        "ESLint",
-        "Visual Studio Code"
+        "AI coding tools"
       ]
     },
     {
-      "name": "Operating Systems",
+      "name": "Other",
       "keywords": [
-        "Windows (installation, configuration, troubleshooting)",
-        "Linux command line"
+        "Technical support for non-technical users",
+        "clear written and verbal communication"
       ]
     }
   ],
   "education": [
     {
       "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
-      "area": "Computer Science (expected Fall 2027)",
+      "area": "Computer Science (expected December 2027)",
       "studyType": "B.S.",
       "startDate": "2023-09-01",
       "endDate": "Present",
       "courses": [
-        "ICS 111 and ICS 211: introductory programming and data structures in Java",
-        "ICS 212: Program Structure in C and C++",
-        "ICS 314: Software Engineering",
-        "ICS 485: team video game project"
+        "Relevant coursework: Software Engineering, Program Structure, Algorithms, Discrete Mathematics",
+        "Spring 2027: Data Science Fundamentals"
       ]
     }
   ],
   "work": [
     {
-      "company": "Honolulu, HI",
-      "position": "Bartender",
+      "company": "Hawaii Department of Human Services, Honolulu, HI",
+      "position": "Information Technology Support Specialist Intern",
       "website": "",
-      "startDate": "2026-01-01",
-      "endDate": "Present",
+      "startDate": "2026-06-01",
+      "endDate": "2026-11-30",
       "summary": "",
       "highlights": [
-        "Provide attentive service in a fast-paced, high-volume environment",
-        "Manage several priorities at once while staying accurate and professional"
-      ]
-    },
-    {
-      "company": "Hawaii Film Industry",
-      "position": "Background Actor",
-      "website": "",
-      "startDate": "2024-01-01",
-      "endDate": "Present",
-      "summary": "",
-      "highlights": [
-        "Work on-set roles across multiple film and television productions",
-        "Follow detailed direction on tight, changing schedules"
-      ]
-    },
-    {
-      "company": "Independent",
-      "position": "IT Support",
-      "website": "",
-      "startDate": "2023-01-01",
-      "endDate": "Present",
-      "summary": "",
-      "highlights": [
-        "Install and configure Windows for friends and family",
-        "Diagnose and fix hardware, driver, and software problems"
-      ]
-    },
-    {
-      "company": "Coffee Shop, Waialua, HI",
-      "position": "Barista",
-      "website": "",
-      "startDate": "2021-01-01",
-      "endDate": "2023-12-31",
-      "summary": "",
-      "highlights": [
-        "Prepared and served drinks with consistent quality",
-        "Handled cash transactions and supported the team during busy shifts"
+        "Managed user accounts and security group membership in Active Directory, handling password resets and access changes for employees",
+        "Set up and deployed new workstations across office locations, covering hardware installation, peripheral setup, and user-ready configuration",
+        "Resolved help desk calls for login failures, printer problems, network connectivity, and software errors",
+        "Fixed staff issues through remote desktop tools, cutting employee downtime across multiple offices without on-site visits",
+        "Explained fixes to non-technical staff in plain language so they could resolve repeat issues on their own"
       ]
     }
   ],
@@ -168,6 +158,34 @@
   "references": [
     {
       "name": "Available upon request"
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Self-Directed",
+      "position": "Security Labs and Vulnerability Research",
+      "website": "",
+      "startDate": "2026-01-01",
+      "endDate": "Present",
+      "summary": "",
+      "highlights": [
+        "Completed 15 Hack The Box machines in Kali Linux, running enumeration and web exploitation with Nmap, ffuf, Hydra, and Burp Suite",
+        "Researched public CVEs and reproduced them against lab targets, including a Next.js middleware authentication bypass (CVE-2025-29927)",
+        "Submitted a web vulnerability to a HackerOne bug bounty program (triaged as a duplicate of a prior report)"
+      ]
+    },
+    {
+      "organization": "Personal Project",
+      "position": "Ask the Captain: Full-Stack AI Web App",
+      "website": "",
+      "startDate": "2026-11-01",
+      "endDate": "",
+      "summary": "",
+      "highlights": [
+        "Built a React and Node/Express web app that answers nervous flyers' questions, with responses streamed token by token from the Claude API",
+        "Kept the API key server-side and added input validation and error handling so no secrets reach the client",
+        "Deployed the app to Vercel and wrote setup and deployment docs in a README"
+      ]
     }
   ]
 }

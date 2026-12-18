@@ -130,14 +130,14 @@ layout: home
             <div class="col-3">
               <p class="m-0 text-end">
                 {% if entry.startDate %}
-                  {{ entry.startDate | slice: 0,4 }}
+                  {{ entry.startDate | date: "%b %Y" }}
                 {% endif %}
                 {% if entry.startDate and entry.startDate != '' and entry.endDate and entry.endDate != '' %}
                 -
                 {% endif %}
                 {% if entry.endDate %}
                 {% if entry.endDate != "Present" %}
-                  {{ entry.endDate | slice: 0,4 }}
+                  {{ entry.endDate | date: "%b %Y" }}
                 {% else %}
                   {{ entry.endDate }}
                 {% endif %}
@@ -153,7 +153,7 @@ layout: home
     {% if site.data.bio.volunteer %}
       <div class="row pt-4 align-items-start">
         <div class="col-lg-3">
-          <h1 class="display-6 text-start m-0">Activities</h1>
+          <h1 class="display-6 text-start m-0">Projects</h1>
         </div>
         <div class="col-lg-9">
           {% for entry in site.data.bio.volunteer %}
