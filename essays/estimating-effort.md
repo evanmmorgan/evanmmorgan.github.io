@@ -51,7 +51,7 @@ My individual estimates were off by an average of about 40% per task. Writing th
 
 **It helped the team balance work.** Every team member estimated their own issues on a shared sheet, so we could see who was carrying what. In M3, the Rate My Professors integration (#96) was estimated at 5 hours by Jenna and then reassigned to me. Without the estimate, nobody would have known how much work was moving.
 
-**It flagged the one task that went badly.** #38 was estimated at 8 hours and took 18. Having the number in front of me made it clear the task had gone off the rails, not just felt slow.
+**It flagged the one task that went badly.** #38 was estimated at 8 hours and took 18. Without the number in front of me, I would have said the task felt slow. With it, I could see that the task had taken more than twice as long as I planned.
 
 ## One task caused nearly all of the error
 
