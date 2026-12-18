@@ -5,6 +5,8 @@ title: "What I Handed Off and What I Kept"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-15
 published: true
+# draft: true keeps this page online at its address but leaves it out of the essay list.
+draft: true
 labels:
   - Software Engineering
   - AI

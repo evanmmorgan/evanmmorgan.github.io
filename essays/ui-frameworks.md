@@ -11,19 +11,19 @@ labels:
   - UI Frameworks
 ---
 
-<img width="600px" class="rounded" src="../img/ui-frameworks/browser_history.png" alt="A page that was built with plain HTML and CSS.">
-
-<img width="600px" class="rounded" src="../img/ui-frameworks/apple_clone.png" alt="A page that was made with Bootstrap 5.">
-
-*2 different pages I made for in class assignments. One is an apple website clone made with Bootstrap 5; the other browser history site uses plain HTML and CSS*
-
 ## The first hour is miserable
 
-The first time you open the Bootstrap 5 documentation, it feels like you signed up to learn a second language. There are containers, rows, and columns. There are breakpoints called `sm`, `md`, `lg`, `xl`, and `xxl`. There are spacing classes like `mt-3`, `px-2`, and `gy-4`, and you have to memorize what each letter and number means before you can center a box on the screen.
+Bootstrap is a library of ready-made styles for building web pages. The first time you open the documentation for version 5, it feels like you signed up to learn a second language. There are containers, rows, and columns. There are breakpoints called `sm`, `md`, `lg`, `xl`, and `xxl`. There are spacing classes like `mt-3`, `px-2`, and `gy-4`, and you have to memorize what each letter and number means before you can center a box on the screen.
 
 My first attempt at rebuilding an existing website with Bootstrap took me well over an hour, and most of that time went into reading docs and guessing which class did what. I knew how to write a `div` and give it a margin. Why should I learn a whole vocabulary of class names to do the same thing?
 
 That question is fair. It took a few more weeks of practice before I had an answer I believed.
+
+<img width="600px" class="rounded" src="../img/ui-frameworks/browser_history.png" alt="A page that was built with plain HTML and CSS.">
+
+<img width="600px" class="rounded" src="../img/ui-frameworks/apple_clone.png" alt="A page that was made with Bootstrap 5.">
+
+*Two pages I built for practice. The browser history page uses plain HTML and CSS. The copy of Apple's home page uses Bootstrap 5.*
 
 ## What raw CSS asks of you
 

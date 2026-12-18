@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Estimating and Tracking Effort on Class Detective"
+title: "I Was Off by Eight Hours, and One Task Did It"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-13
 published: true
@@ -13,7 +13,7 @@ labels:
 
 Class Detective is a Next.js web app that helps University of Hawaiʻi students find courses they're eligible for, plan semesters, and compare schedules with friends. Our team of four built it over three milestones. My work centered on the backend: account creation, the transcript JSON format and CSV converter, moving accounts and course plans into PostgreSQL with Prisma, and the friends and plan-sharing features.
 
-Here are my estimates and actuals from our team's effort report:
+For every task, I wrote down how long I thought it would take, then tracked how long it did. An *issue* below is one tracked task, and M1 to M3 are our three milestones:
 
 | Milestone | Issue | Task | Estimated (hrs) | Coding (hrs) | Non-coding (hrs) | Actual total (hrs) |
 |---|---|---|---|---|---|---|
@@ -27,12 +27,13 @@ Here are my estimates and actuals from our team's effort report:
 | M3 | #96 | Rate My Professors Integration | 5* | 1 | 1 | 2 |
 | M3 | #62 | Add Persistent Plan Sharing | 2 | 2 | 0.5 | 2.5 |
 | | | **Total** | **44** | **39** | **13** | **52** |
+{:.table .table-sm}
 
 *\*Jenna estimated #96 before it was reassigned to me.*
 
 Overall I underestimated by 8 hours, or about 18%. By milestone, M1 came in at 18 hours against 15 estimated, M2 at 25 against 18, and M3 at 9 against 11.
 
-## 1. How I Made My Effort Estimates
+## Guessing from coursework
 
 I had about 24 months of software development experience going in, mostly in classes. I had never built a full-stack app with a hosted database, so for M1 I had no direct history to draw from. I estimated by picturing the steps and comparing each task to the closest thing I'd done in coursework. Account creation looked like the biggest unknown, so I gave it 8 hours. Defining a JSON structure and writing a CSV converter looked like small, familiar data-handling jobs, so they got 3 and 4.
 
@@ -40,9 +41,9 @@ From M2 on, I had my own numbers to compare against. Backend account creation in
 
 By M3 I relied on the fact that the database setup was already done. Connecting the friends list and friend codes reused the Prisma patterns I'd built in M2, so I kept those estimates small (3 and 1 hours).
 
-## 2. Did Estimating in Advance Help?
+## Bad estimates still helped
 
-Yes, even though my individual estimates were off by an average of about 40% per task.
+My individual estimates were off by an average of about 40% per task. Writing them down was still worth it.
 
 **It made me break work into tasks I could finish.** In M1, writing an estimate for "transcripts" forced me to split it into defining the JSON structure (#8) and writing the CSV converter (#14). The structure had to exist before the converter could target it. I committed the JSON definition and the converter about 40 minutes apart on November 12 because the split made the order obvious.
 
@@ -52,20 +53,20 @@ Yes, even though my individual estimates were off by an average of about 40% per
 
 **It flagged the one task that went badly.** #38 was estimated at 8 hours and took 18. Having the number in front of me made it clear the task had gone off the rails, not just felt slow.
 
-## 3. Was Tracking Actual Effort Useful?
+## One task caused nearly all of the error
 
-Yes. The main thing tracking showed me was that my error was not spread evenly. One task caused nearly all of it.
+The main thing tracking showed me was that my error was not spread evenly. One task caused nearly all of it.
 
 If I remove #38, my estimates total 36 hours and my actuals total 34. I was close on everything else. #38 alone was 10 hours over. Looking at my commits for that issue on November 30 explains why. I first connected registration and login to a Neon-hosted PostgreSQL database, then had to wire test database secrets into GitHub Actions, then switched the project to Prisma, then fixed Playwright tests that broke against the new setup. My estimate assumed one database integration. The real work was an integration, a provider switch, and a CI change.
 
 That changed how I estimated afterward in two ways:
 
 - **I estimated reused work lower.** #40 came in at 7 hours against an estimate of 10, because #38 had already set up Prisma and the database connection. In M3 I estimated the friends tasks low for the same reason, and they landed within half an hour of the estimate.
-- **I kept tasks small.** My M2 tasks were 8 and 10 hours. My M3 tasks were all 5 hours or less. Smaller tasks had smaller misses: my M3 estimates were off by 4 hours total across four tasks, and 3 of those came from a task someone else estimated, compared to 13 hours across two tasks in M2.
+- **I kept tasks small.** My M2 tasks were 8 and 10 hours. My M3 tasks were all 5 hours or less. Smaller tasks had smaller misses: my M3 estimates were off by 4 hours total across four tasks, and 3 of those hours came from a task someone else estimated, compared to 13 hours across two tasks in M2.
 
 Tracking also split coding from non-coding time. Across the project, 13 of my 52 hours (25%) were non-coding: planning, team discussion, and documentation. I didn't plan for that in M1 and it showed up in the JSON structure task.
 
-## 4. How I Tracked Actual Effort and How Accurate It Was
+## How far to trust my numbers
 
 For coding time, I checked my start and end times for each work session and rounded to the nearest half hour. For non-coding time, I made a best guess after finishing each task. I entered both into our team's shared Effort Estimation spreadsheet, which had separate columns for coding and non-coding hours per issue.
 
@@ -78,7 +79,7 @@ My coding numbers are reasonably accurate, probably within about half an hour pe
 
 Overall I think my totals are within about 10 to 15% of the real time, and probably on the low side.
 
-## 5. What I Would Change Next Time
+## What I would change next time
 
 1. **Use a timer for every session, including non-coding work.** A tool like Toggl would replace end-of-task guessing for meetings, docs, and reviews, which were my least accurate numbers.
 2. **Separate setup from feature work.** #38 should have been two or three issues: database provider setup, CI test database configuration, and the login and registration connection. Each would have been easier to estimate, and the provider switch would have been visible as its own cost.
@@ -86,6 +87,6 @@ Overall I think my totals are within about 10 to 15% of the real time, and proba
 4. **Re-estimate partway through.** When #38 passed 8 hours I kept going. I should have stopped, written a new estimate, and told the team so they could plan around it.
 5. **Track one issue at a time.** Logging hours per issue as I switch, instead of splitting a day afterward, would fix the overlap problem from November 30.
 
-## 6. AI Use
+## AI usage
 
-I did not use AI tools for estimating or tracking effort.
+I did not use AI tools for estimating or tracking effort. I used Claude (Anthropic) to revise the headings and wording of this essay.
