@@ -1,111 +1,168 @@
 {
   "basics": {
     "name": "Evan Morgan",
-    "label": "Student",
+    "label": "Computer Science Student",
     "picture": "https://github.com/evanmmorgan.png",
     "email": "evanmorg@hawaii.edu",
     "phone": "808-979-6710",
     "website": "https://evanmmorgan.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Fall, 2027.",
-    "location": { "address": "", "postalCode": "96826", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
+    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaiʻi at Mānoa, and I expect to graduate in Fall 2027. I like working on the parts of an application that users never see, such as accounts, databases, and permissions, and I am looking toward a career in backend development or cybersecurity.",
+    "location": {
+      "address": "",
+      "postalCode": "96826",
+      "city": "Honolulu",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
     "profiles": [
-      { "network": "github", "username": "evanmmorgan", "url": "http://github.com/evanmmorgan" },
-      { "network": "linkedin", "username": "evanmorg", "url": "www.linkedin.com/in/evan-morgan-894a43420" },
+      {
+        "network": "github",
+        "username": "evanmmorgan",
+        "url": "https://github.com/evanmmorgan"
+      },
+      {
+        "network": "linkedin",
+        "username": "evan-morgan-894a43420",
+        "url": "https://www.linkedin.com/in/evan-morgan-894a43420"
+      }
     ]
   },
   "interests": [
-    { "name": "Watches" },
-    { "name": "Game Development" },
-    { "name": "Running" },
-    { "name": "Python Scripting" },
-    { "name": "Cybersecurity labs" }
+    {
+      "name": "Backend Development"
+    },
+    {
+      "name": "Game Development"
+    },
+    {
+      "name": "Cybersecurity Labs"
+    },
+    {
+      "name": "Python Scripting"
+    },
+    {
+      "name": "Running"
+    },
+    {
+      "name": "Watches"
+    }
   ],
   "skills": [
     {
-      "name": "Languages and Frameworks",
-      "keywords": [ "C", "C++", "Java", "Javascript", "Python"]
+      "name": "Languages",
+      "keywords": [
+        "TypeScript",
+        "JavaScript",
+        "Java",
+        "C",
+        "C++",
+        "Python",
+        "C#",
+        "HTML",
+        "CSS"
+      ]
     },
     {
-      "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "Ubuntu", "Git/GitHub", "g++", "TI LaunchPad" ]
+      "name": "Frameworks and Databases",
+      "keywords": [
+        "Next.js",
+        "React",
+        "Bootstrap 5",
+        "Prisma",
+        "PostgreSQL",
+        "Unity"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "Git",
+        "GitHub",
+        "GitHub Actions",
+        "Playwright",
+        "ESLint",
+        "Visual Studio Code"
+      ]
+    },
+    {
+      "name": "Operating Systems",
+      "keywords": [
+        "Windows (installation, configuration, troubleshooting)",
+        "Linux command line"
+      ]
     }
   ],
   "education": [
     {
-      "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science (expected Fall, 2027)",
+      "institution": "University of Hawaiʻi at Mānoa, Honolulu, HI",
+      "area": "Computer Science (expected Fall 2027)",
       "studyType": "B.S.",
       "startDate": "2023-09-01",
       "endDate": "Present",
       "courses": [
+        "ICS 111 and ICS 211: introductory programming and data structures in Java",
+        "ICS 212: Program Structure in C and C++",
+        "ICS 314: Software Engineering",
+        "ICS 485: team video game project"
       ]
     }
   ],
   "work": [
     {
-      "company": "UH Manoa Board of Publications",
-      "position": "Web Developer",
+      "company": "Honolulu, HI",
+      "position": "Bartender",
       "website": "",
-      "startDate": "2015-08-01",
+      "startDate": "2026-01-01",
       "endDate": "Present",
-      "summary": "Head of online presence for Ka Leo",
+      "summary": "",
       "highlights": [
-        "Maintain, update, and oversee official college newspaper website",
-        "Drive, design and build student-community projects for UH Manoa"
+        "Provide attentive service in a fast-paced, high-volume environment",
+        "Manage several priorities at once while staying accurate and professional"
       ]
     },
     {
-      "company": "UH Information Technology Services",
-      "position": "Help Desk Consultant",
-      "website": "http://www.hawaii.edu/its/",
-      "startDate": "2015-01-01",
-      "endDate": "2016-03-15",
+      "company": "Hawaii Film Industry",
+      "position": "Background Actor",
+      "website": "",
+      "startDate": "2024-01-01",
+      "endDate": "Present",
       "summary": "",
       "highlights": [
-        "Troubleshoot software, hardware and networking issues over the phone",
-        "Answer phone and email responses to the ITS Help Desk"
-      ]
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "Center for Renewable Energy and Island Sustainability",
-      "website": "http://manoa.hawaii.edu/reis",
-      "position": "Software Developer",
-      "startDate": "2016-01-01",
-      "endDate": "Present",
-      "summary": "Lead developer for weather sensing project",
-      "highlights": [
-        "Design firmware for distributed weather sensor network",
-        "Maintain custom data collection and storage infrastructure"
+        "Work on-set roles across multiple film and television productions",
+        "Follow detailed direction on tight, changing schedules"
       ]
     },
     {
-      "organization": "",
+      "company": "Independent",
+      "position": "IT Support",
       "website": "",
-      "position": "Professional organization involvement",
-      "startDate": "",
-      "endDate": "",
+      "startDate": "2023-01-01",
+      "endDate": "Present",
       "summary": "",
       "highlights": [
-        "Chair, ACM Manoa, 2016-Present",
-        "Member, IEEE Student Branch, 2014-Present",
-        "Webmaster/IT Officer, IEEE Student Branch, UH Manoa, 2012-2013"
+        "Install and configure Windows for friends and family",
+        "Diagnose and fix hardware, driver, and software problems"
+      ]
+    },
+    {
+      "company": "Coffee Shop, Waialua, HI",
+      "position": "Barista",
+      "website": "",
+      "startDate": "2021-01-01",
+      "endDate": "2023-12-31",
+      "summary": "",
+      "highlights": [
+        "Prepared and served drinks with consistent quality",
+        "Handled cash transactions and supported the team during busy shifts"
       ]
     }
   ],
   "awards": [
     {
-      "title": "B+ Scholarship",
-      "date": "2013-Present",
-      "awarder": "State of Hawaii",
-      "summary": "Scholarships awarded to incoming freshmen and continuing students who complete a rigorous high school curriculum with a minimum overall GPA of 3.0 at a Hawai'i public school."
-    },
-    {
-      "title": "First place",
-      "date": "2015",
-      "awarder": "University of Hawaii Micromouse Competition",
-      "summary": "My team won first place in 2015.  See my portfolio site for more details."
+      "title": "First Place, Unity Section",
+      "date": "2025",
+      "awarder": "Google AI Hackathon, UH Mānoa",
+      "summary": "My team built an AI chatbot in Unity that teaches people about Hawaiian green sea turtles."
     }
   ],
   "references": [
